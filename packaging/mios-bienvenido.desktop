@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=miOS Bienvenido
+Comment=Conoce miOS GNU/Linux
+Exec=mios-bienvenido
+Icon=mios-bienvenido
+Terminal=false
+Categories=GTK;System;
+StartupNotify=true

@@ -1,0 +1,10 @@
+Package: mios-bienvenido
+Version: @VERSION@
+Section: x11
+Priority: optional
+Architecture: all
+Maintainer: miOS GNU/Linux <packages@mios.invalid>
+Depends: python3, python3-gi, gir1.2-gtk-3.0, gir1.2-gdkpixbuf-2.0
+Recommends: fonts-montserrat
+Description: Aplicacion de bienvenida de miOS GNU/Linux
+ Recorrido visual del escritorio miOS con enlaces a la comunidad y sus recursos.
